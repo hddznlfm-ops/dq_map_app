@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新烟碱类农药汇总表</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+            padding: 40px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 28px;
+            color: #1a3c6e;
+            margin-bottom: 8px;
+            letter-spacing: 2px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #e8edf3;
+            padding-bottom: 20px;
+        }
+        .intro-box {
+            background: #f0f6ff;
+            border-left: 4px solid #2d7fc1;
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 30px;
+            font-size: 14px;
+            line-height: 1.8;
+            color: #333;
+        }
+        .intro-box strong {
+            color: #1a3c6e;
+        }
+        .generation-section {
+            margin-bottom: 35px;
+        }
+        .generation-title {
+            font-size: 20px;
+            color: #fff;
+            background: linear-gradient(135deg, #2d7fc1, #1a5a8a);
+            padding: 10px 20px;
+            border-radius: 8px 8px 0 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .generation-title .badge {
+            background: rgba(255,255,255,0.25);
+            padding: 2px 12px;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: normal;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            border-radius: 0 0 8px 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+        thead {
+            background: #e8edf3;
+        }
+        thead th {
+            padding: 12px 15px;
+            text-align: left;
+            font-size: 14px;
+            color: #1a3c6e;
+            font-weight: 600;
+            border-bottom: 2px solid #d0d8e3;
+        }
+        tbody td {
+            padding: 12px 15px;
+            font-size: 14px;
+            color: #333;
+            border-bottom: 1px solid #eef1f5;
+            vertical-align: top;
+        }
+        tbody tr:hover {
+            background: #f5f9ff;
+        }
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+        .cas-code {
+            font-family: "Consolas", "Courier New", monospace;
+            font-size: 13px;
+            color: #888;
+        }
+        .feature-tag {
+            display: inline-block;
+            background: #e8f5e9;
+            color: #2e7d32;
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+        }
+        .feature-tag.warning {
+            background: #fff3e0;
+            color: #e65100;
+        }
+        .feature-tag.info {
+            background: #e3f2fd;
+            color: #1565c0;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e8edf3;
+            font-size: 12px;
+            color: #999;
+        }
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        .summary-card {
+            background: #f8faff;
+            border: 1px solid #e0e8f0;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+        }
+        .summary-card .number {
+            font-size: 28px;
+            font-weight: bold;
+            color: #1a3c6e;
+        }
+        .summary-card .label {
+            font-size: 13px;
+            color: #666;
+            margin-top: 4px;
+        }
+        @media (max-width: 768px) {
+            .container { padding: 20px; }
+            table { font-size: 13px; }
+            thead th, tbody td { padding: 8px 10px; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>🧪 新烟碱类杀虫剂汇总表</h1>
+    <div class="subtitle">Neonicotinoids — 全面梳理与分类</div>
+
+    <div class="intro-box">
+        <strong>📖 概述：</strong>
+        新烟碱类杀虫剂（Neonicotinoids）是一类作用于昆虫烟碱型乙酰胆碱受体（nAChRs）的神经活性杀虫剂，具有<strong>高效、广谱、内吸性强</strong>等特点。自1991年首个品种吡虫啉上市以来，已成为全球使用量最大的杀虫剂类别之一。根据化学结构和上市时间，通常划分为三代产品。
+    </div>
+
+    <div class="summary-grid">
+        <div class="summary-card">
+            <div class="number">10</div>
+            <div class="label">收录化合物总数</div>
+        </div>
+        <div class="summary-card">
+            <div class="number">3</div>
+            <div class="label">代际分类</div>
+        </div>
+        <div class="summary-card">
+            <div class="number">1991</div>
+            <div class="label">首个品种上市年份</div>
+        </div>
+        <div class="summary-card">
+            <div class="number">nAChRs</div>
+            <div class="label">作用靶标</div>
+        </div>
+    </div>
+
+    <!-- 第一代 -->
+    <div class="generation-section">
+        <div class="generation-title">
+            📌 第一代（经典新烟碱类）
+            <span class="badge">6 种化合物</span>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width:18%">中文名称</th>
+                    <th style="width:22%">英文名称</th>
+                    <th style="width:22%">CAS 号</th>
+                    <th style="width:38%">主要特点</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>吡虫啉</strong></td>
+                    <td>Imidacloprid</td>
+                    <td class="cas-code">138261-41-3</td>
+                    <td><span class="feature-tag">经典</span> 最早上市（1991年），应用最广泛，对蚜虫、飞虱、蓟马高效</td>
+                </tr>
+                <tr>
+                    <td><strong>啶虫脒</strong></td>
+                    <td>Acetamiprid</td>
+                    <td class="cas-code">135410-20-7</td>
+                    <td><span class="feature-tag info">高效</span> 对蚜虫、飞虱高效，速效性好，用于蔬菜、果树</td>
+                </tr>
+                <tr>
+                    <td><strong>烯啶虫胺</strong></td>
+                    <td>Nitenpyram</td>
+                    <td class="cas-code">150824-47-8</td>
+                    <td><span class="feature-tag info">速效</span> 速效性强，水溶性好，用于水稻、蔬菜、卫生害虫</td>
+                </tr>
+                <tr>
+                    <td><strong>噻虫嗪</strong></td>
+                    <td>Thiamethoxam</td>
+                    <td class="cas-code">153719-23-4</td>
+                    <td><span class="feature-tag info">内吸</span> 内吸性强，持效期长，对刺吸式口器害虫高效</td>
+                </tr>
+                <tr>
+                    <td><strong>噻虫胺</strong></td>
+                    <td>Clothianidin</td>
+                    <td class="cas-code">210880-92-5</td>
+                    <td><span class="feature-tag info">广谱</span> 对地下害虫效果好，用于土壤处理和种子处理</td>
+                </tr>
+                <tr>
+                    <td><strong>噻虫啉</strong></td>
+                    <td>Thiacloprid</td>
+                    <td class="cas-code">111988-49-9</td>
+                    <td><span class="feature-tag info">专效</span> 对鳞翅目害虫高效，也用于果树、蔬菜</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 第二代 -->
+    <div class="generation-section">
+        <div class="generation-title" style="background: linear-gradient(135deg, #43a047, #2e7d32);">
+            📌 第二代（呋喃烟碱类）
+            <span class="badge">1 种化合物</span>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width:18%">中文名称</th>
+                    <th style="width:22%">英文名称</th>
+                    <th style="width:22%">CAS 号</th>
+                    <th style="width:38%">主要特点</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>呋虫胺</strong></td>
+                    <td>Dinotefuran</td>
+                    <td class="cas-code">165252-70-0</td>
+                    <td><span class="feature-tag">第三代</span> <span class="feature-tag info">水溶性好</span> 化学结构独特（含四氢呋喃环），水溶性极好，速效性强，对半翅目、鞘翅目高效</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 第三代/新型 -->
+    <div class="generation-section">
+        <div class="generation-title" style="background: linear-gradient(135deg, #e65100, #bf360c);">
+            📌 第三代 / 新型新烟碱类及类似物
+            <span class="badge">3 种化合物</span>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width:18%">中文名称</th>
+                    <th style="width:22%">英文名称</th>
+                    <th style="width:22%">CAS 号</th>
+                    <th style="width:38%">主要特点</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>氟啶虫胺腈</strong></td>
+                    <td>Sulfoxaflor</td>
+                    <td class="cas-code">946578-00-3</td>
+                    <td><span class="feature-tag warning">磺酰亚胺类</span> 新型化学结构，对传统新烟碱产生抗性的害虫有效，对蜜蜂毒性相对较低</td>
+                </tr>
+                <tr>
+                    <td><strong>三氟苯嘧啶</strong></td>
+                    <td>Triflumezopyrim</td>
+                    <td class="cas-code">1263133-33-0</td>
+                    <td><span class="feature-tag warning">介离子类</span> 全新作用机制的介离子类杀虫剂，对稻飞虱特效，对非靶标生物安全</td>
+                </tr>
+                <tr>
+                    <td><strong>氟吡呋喃酮</strong></td>
+                    <td>Flupyradifurone</td>
+                    <td class="cas-code">951659-40-8</td>
+                    <td><span class="feature-tag warning">丁烯酸内酯类</span> 新型丁烯酸内酯类结构，对蜜蜂较安全，可用于开花作物</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 补充说明 -->
+    <div style="margin-top: 30px; background: #fafafa; border-radius: 8px; padding: 20px;">
+        <h3 style="font-size: 16px; color: #1a3c6e; margin-bottom: 12px;">📋 补充说明</h3>
+        <table style="box-shadow: none; border: 1px solid #e0e8f0;">
+            <thead>
+                <tr>
+                    <th style="width:25%">项目</th>
+                    <th style="width:75%">说明</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>作用机制</strong></td>
+                    <td>选择性作用于昆虫烟碱型乙酰胆碱受体（nAChRs），引起神经持续兴奋，导致昆虫麻痹死亡</td>
+                </tr>
+                <tr>
+                    <td><strong>主要防治对象</strong></td>
+                    <td>蚜虫、飞虱、叶蝉、蓟马、粉虱等刺吸式口器害虫，部分品种对鳞翅目、鞘翅目、地下害虫有效</td>
+                </tr>
+                <tr>
+                    <td><strong>环境关注</strong></td>
+                    <td>对蜜蜂等传粉昆虫高毒，多个品种在欧盟被限制或禁止户外使用；在水体中具有一定持久性</td>
+                </tr>
+                <tr>
+                    <td><strong>抗性现状</strong></td>
+                    <td>由于长期大量使用，多种害虫已对第一代新烟碱类产生不同程度抗性，新型品种可有效缓解抗性问题</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="footer">
+        数据整理时间：2026年7月 | 仅供参考，如有更新请以权威机构发布为准
+    </div>
+</div>
+</body>
+</html>
